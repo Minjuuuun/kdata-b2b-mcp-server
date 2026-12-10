@@ -1,0 +1,41 @@
+{
+  "name": "kdata-b2b-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server exposing public B2B registries, US H-1B visa sponsors, UK/EU public tenders, RDAP domain expiry, expired domains, scholarships, and web/e-commerce data via Apify.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "kdata-b2b-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test_smoke.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "apify",
+    "b2b-data",
+    "h1b",
+    "public-tenders",
+    "rdap",
+    "expired-domains",
+    "scholarships",
+    "claude",
+    "cursor"
+  ],
+  "author": "kdata-works",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Minjuuuun/kdata-b2b-mcp-server.git"
+  },
+  "homepage": "https://apify.com/kdata-works",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
